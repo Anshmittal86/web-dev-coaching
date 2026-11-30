@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Async JS</title>
+	</head>
+	<body>
+		<script>
+			// setTimeout(
+			// 	(firstName, lastName) => console.log(`Hello ${firstName} ${lastName}`),
+			// 	5000,
+			// 	'Aman',
+			// 	'Mittal'
+			// );
+
+			let count = 0;
+
+			const timerID = setInterval(() => {
+				if (count >= 10) clearTimeout(timerID);
+
+				console.log(count);
+				count++;
+			}, 1000);
+		</script>
+	</body>
+</html>

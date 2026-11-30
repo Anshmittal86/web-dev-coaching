@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Checking class exist or not</title>
+	</head>
+	<body>
+		<div class="box" id="box"></div>
+
+		<script>
+			const boxEl = document.querySelector('#box');
+
+			if (boxEl.classList.contains('box')) {
+				console.log('Exists the box class');
+			} else {
+				console.log('Not Exists the box class');
+			}
+		</script>
+	</body>
+</html>

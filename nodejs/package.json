@@ -1,0 +1,17 @@
+{
+  "name": "nodejs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node.js coaching sessions, each folder has its own package.json",
+  "license": "ISC",
+  "author": "Ansh Mittal",
+  "type": "commonjs",
+  "scripts": {
+    "basics": "npm start --prefix 01_basics",
+    "cjs": "npm run cjs --prefix 02_cjs_and_esm_module_system",
+    "esm": "npm run esm --prefix 02_cjs_and_esm_module_system"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6"
+  }
+}

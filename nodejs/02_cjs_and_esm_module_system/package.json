@@ -1,0 +1,13 @@
+{
+	"name": "02_cjs_and_esm_module_system",
+	"version": "1.0.0",
+	"description": "CommonJS vs ES Modules, the same math module written both ways",
+	"scripts": {
+		"cjs": "node cjs/index.cjs",
+		"esm": "node esm/index.mjs"
+	},
+	"keywords": [],
+	"author": "Ansh Mittal",
+	"license": "ISC",
+	"type": "commonjs"
+}

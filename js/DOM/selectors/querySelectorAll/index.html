@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>JS QuerySelectorAll</title>
+	</head>
+	<body>
+		<h1 id="title">Hello</h1>
+		<p class="text">First</p>
+		<p class="text">Second</p>
+
+		<script>
+			const paragraphElements = document.querySelectorAll('.text');
+
+			// Output:- NodeList
+			console.log(paragraphElements);
+
+			// Output:- Single Element
+			console.log(paragraphElements[0]);
+		</script>
+	</body>
+</html>

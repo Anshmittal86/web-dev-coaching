@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Fetching data</title>
+
+		<style>
+			:root {
+				--bg: #1b1b1f;
+				--card: #26262c;
+				--border: #3a3a42;
+				--text: #f4f4f4;
+				--muted: #a1a1aa;
+				--accent: #6366f1;
+				--accent-hover: #4f46e5;
+				--radius: 12px;
+			}
+
+			* {
+				box-sizing: border-box;
+				margin: 0;
+				padding: 0;
+			}
+
+			body {
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				gap: 24px;
+				padding: 32px 16px;
+				background-color: var(--bg);
+				color: var(--text);
+				font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+				line-height: 1.5;
+			}
+
+			.card {
+				width: 100%;
+				max-width: 480px;
+				padding: 28px;
+				background-color: var(--card);
+				border: 1px solid var(--border);
+				border-radius: var(--radius);
+				box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+			}
+
+			.card h2 {
+				font-size: 1.25rem;
+				margin-bottom: 4px;
+			}
+
+			.card .subtitle {
+				font-size: 0.875rem;
+				color: var(--muted);
+				margin-bottom: 20px;
+			}
+
+			.badge {
+				display: inline-block;
+				font-size: 0.7rem;
+				font-weight: 700;
+				letter-spacing: 0.05em;
+				padding: 2px 8px;
+				margin-right: 6px;
+				border-radius: 6px;
+				background-color: rgba(99, 102, 241, 0.15);
+				color: #a5b4fc;
+				vertical-align: middle;
+			}
+
+			#para {
+				padding: 14px 16px;
+				margin-bottom: 16px;
+				background-color: var(--bg);
+				border: 1px solid var(--border);
+				border-radius: 8px;
+				color: var(--muted);
+			}
+
+			form {
+				display: flex;
+				flex-direction: column;
+				gap: 16px;
+			}
+
+			.field {
+				display: flex;
+				flex-direction: column;
+				gap: 6px;
+			}
+
+			label {
+				font-size: 0.875rem;
+				font-weight: 600;
+			}
+
+			input[type='text'],
+			textarea {
+				width: 100%;
+				padding: 10px 14px;
+				font: inherit;
+				color: var(--text);
+				background-color: var(--bg);
+				border: 1px solid var(--border);
+				border-radius: 8px;
+				transition: border-color 0.2s, box-shadow 0.2s;
+			}
+
+			textarea {
+				min-height: 110px;
+				resize: vertical;
+			}
+
+			input[type='text']::placeholder,
+			textarea::placeholder {
+				color: #71717a;
+			}
+
+			input[type='text']:focus,
+			textarea:focus {
+				outline: none;
+				border-color: var(--accent);
+				box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+			}
+
+			button,
+			[type='submit'] {
+				width: 100%;
+				padding: 11px 20px;
+				font: inherit;
+				font-weight: 600;
+				color: #fff;
+				background-color: var(--accent);
+				border: none;
+				border-radius: 8px;
+				cursor: pointer;
+				transition: background-color 0.2s, transform 0.1s;
+			}
+
+			button:hover,
+			[type='submit']:hover {
+				background-color: var(--accent-hover);
+			}
+
+			button:active,
+			[type='submit']:active {
+				transform: scale(0.98);
+			}
+
+			button:focus-visible,
+			[type='submit']:focus-visible {
+				outline: 2px solid #a5b4fc;
+				outline-offset: 2px;
+			}
+
+			.hint {
+				font-size: 0.8rem;
+				color: var(--muted);
+				text-align: center;
+			}
+
+			kbd {
+				padding: 1px 6px;
+				font-size: 0.75rem;
+				border: 1px solid var(--border);
+				border-radius: 4px;
+				background-color: var(--card);
+			}
+		</style>
+	</head>
+	<body>
+		<div class="card">
+			<h2><span class="badge">POST</span>JSON Body</h2>
+			<p class="subtitle">Sends a hard-coded post object with <code>JSON.stringify()</code>.</p>
+			<p id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic, ut.</p>
+			<input type="submit" value="Send Post" id="submit" />
+		</div>
+
+		<div class="card">
+			<h2><span class="badge">POST</span>Form Data</h2>
+			<p class="subtitle">Sends the form fields using <code>new FormData(form)</code>.</p>
+
+			<form action="#" id="myForm">
+				<div class="field">
+					<label for="title">Title</label>
+					<input type="text" name="title" id="title" placeholder="Enter post title" required />
+				</div>
+
+				<div class="field">
+					<label for="body">Body</label>
+					<textarea name="body" id="body" placeholder="Write something..." required></textarea>
+				</div>
+
+				<button type="submit">Submit</button>
+			</form>
+		</div>
+
+		<p class="hint">Open DevTools <kbd>F12</kbd> → Console to see the API responses.</p>
+
+		<script src="./script.js"></script>
+	</body>
+</html>

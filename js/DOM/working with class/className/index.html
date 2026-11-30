@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Checking class exist or not</title>
+	</head>
+	<body>
+		<div class="box active" id="box"></div>
+
+		<script>
+			const boxEl = document.querySelector('#box');
+
+			// Getting the all class value
+			boxEl.className = 'dark active';
+
+			console.log(boxEl.className);
+		</script>
+	</body>
+</html>

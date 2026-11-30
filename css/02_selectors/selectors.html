@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>CSS Selectors Example</title>
+		<style>
+			/* 1. Universal Selector */
+			* {
+				color: red;
+			}
+
+			/* 2. Tag Selector */
+			p {
+				color: aqua;
+			}
+
+			/* 3. Class Selector */
+			/* .highlight {
+				color: blue;
+			} */
+
+			/* 4. ID Selector */
+			#header {
+				color: green;
+			}
+
+			/* 5. Attribute Selector */
+			[type] {
+				color: teal;
+				background-color: yellow;
+			}
+
+			/* 6. Descendant Selector */
+			article p {
+				color: gold;
+			}
+
+			/* 7. Child Selector */
+			article > p {
+				color: blue;
+			}
+
+			/* 8. Adjacent Sibling Selector */
+			header + p {
+				background-color: red;
+			}
+
+			/* 9. General Sibling Selector */
+			header ~ p {
+				background-color: red;
+			}
+
+			/* 10. Pseudo-class Selector */
+			header:hover {
+				background-color: yellow;
+			}
+
+			input:focus {
+				background-color: red;
+			}
+
+			a:link {
+				color: black;
+			}
+
+			a:visited {
+				color: blue;
+			}
+
+			a:hover {
+				color: brown;
+			}
+
+			a:active {
+				color: green;
+			}
+
+			article p:nth-child(1) {
+				background-color: aqua;
+			}
+
+			/* 11. Pseudo-element Selector */
+			.para::first-letter {
+				font-size: 40px;
+			}
+
+			.para::first-line {
+				color: yellow;
+			}
+
+			::selection {
+				background-color: grey;
+				color: #222;
+			}
+
+			/* 12. Grouping Selector */
+			header,
+			h1,
+			p,
+			input {
+				background-color: green;
+			}
+		</style>
+	</head>
+	<body>
+		<header id="header">This is the header</header>
+
+		<p class="para">
+			Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates nobis corrupti aperiam
+			ratione delectus quasi laudantium voluptas, facere voluptatibus necessitatibus consequatur,
+			molestiae eos aut libero! Architecto nobis obcaecati assumenda totam earum beatae facere.
+			Fugiat veniam, natus quam maxime harum quidem voluptatibus earum ipsum, adipisci cumque minus
+			nobis beatae eum tempore? Praesentium rem illo aut eaque adipisci eos vero quaerat expedita
+			voluptas voluptate vel, sunt laboriosam rerum libero consequatur molestiae nulla velit, iste,
+			nisi perferendis possimus ratione placeat similique sequi. Soluta, consectetur! Quis
+			dignissimos obcaecati nihil in corrupti nobis eligendi laboriosam repellendus quos.
+			Consequatur quae, in eius fugiat dolore ad minus.
+		</p>
+		<p>This is a regular paragraph showing the type selector.</p>
+		<h1>Main Heading</h1>
+		<a href="https://www.google.com">Google</a>
+		<p class="highlight">This paragraph has a highlight class, demonstrating the class selector.</p>
+
+		<input type="text" placeholder="Enter text here" />
+
+		<article>
+			<p class="highlight">This paragraph is inside an article, showing the descendant selector.</p>
+			<p class="highlight">This paragraph is inside an article, showing the descendant selector.</p>
+			<div>
+				<p class="highlight">
+					Lorem ipsum dolor, sit amet consectetur adipisicing elit. Cum, debitis.
+				</p>
+			</div>
+		</article>
+
+		<div>
+			<p>I am a Child</p>
+			<p>I am a Child</p>
+			<section>
+				<p>I am a Descendant</p>
+			</section>
+			<p>I am a Child</p>
+		</div>
+
+		<h2>Sub Heading</h2>
+		<p>This is a sibling paragraph to h2, demonstrating the general sibling selector.</p>
+		<div>This is a sibling div to h2.</div>
+		<p>This is another sibling paragraph to h2.</p>
+
+		<a href="#">Hover over me to see the pseudo-class selector in action</a>
+
+		<p type="">
+			This paragraph demonstrates pseudo-element selectors with a styled first line and first
+			letter.
+		</p>
+
+		<h3>Heading 3</h3>
+
+		<p>The headings h1, h2, and h3 use the grouping selector for consistent font family.</p>
+
+		<script src="./script.js"></script>
+	</body>
+</html>

@@ -1,0 +1,19 @@
+{
+	"name": "03_events",
+	"version": "1.0.0",
+	"description": "Node.js EventEmitter concepts, one file per concept",
+	"scripts": {
+		"basic": "node 01_basic_listener.js",
+		"multiple": "node 02_multiple_listeners.js",
+		"once": "node 03_once_listener.js",
+		"args": "node 04_passing_arguments.js",
+		"remove": "node 05_removing_listener.js",
+		"count": "node 06_listener_count.js",
+		"error": "node 07_error_event.js",
+		"custom": "node 08_custom_emitter_class.js"
+	},
+	"keywords": [],
+	"author": "Ansh Mittal",
+	"license": "ISC",
+	"type": "commonjs"
+}

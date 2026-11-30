@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>JS innerHTML</title>
+	</head>
+	<body>
+		<div class="title-container">
+			<h1 class="title">Hello</h1>
+		</div>
+
+		<script>
+			const titleContainer = document.querySelector('.title-container');
+
+			// Changing HTML Content (Replace old and add new)
+			titleContainer.innerHTML = '<p class="title">Hello</p>';
+
+			// Changing HTML Content (Appending)
+			titleContainer.innerHTML += '<p class="title">Hello</p>';
+		</script>
+	</body>
+</html>

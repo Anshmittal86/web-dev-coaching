@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>CSS Doughnut</title>
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+
+			body {
+				width: 100vw;
+				height: 100vh;
+				background-color: #dcd3d3;
+				padding: 20px;
+
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			}
+
+			.outer-circle {
+				width: 200px;
+				height: 200px;
+				background-color: #3498db;
+				border-radius: 50%;
+
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			}
+
+			.inner-circle {
+				width: 100px;
+				height: 100px;
+				background-color: #dcd3d3;
+				border-radius: 50%;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="outer-circle">
+			<div class="inner-circle"></div>
+		</div>
+	</body>
+</html>

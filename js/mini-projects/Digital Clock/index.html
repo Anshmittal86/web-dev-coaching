@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Digital CLock</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Space+Mono&family=Work+Sans:wght@500&display=swap"
+			rel="stylesheet"
+		/>
+		<style>
+			/* Reset */
+			*,
+			*::before,
+			*::after {
+				box-sizing: border-box;
+			}
+
+			* {
+				margin: 0;
+				padding: 0;
+			}
+
+			body {
+				min-block-size: 100vh;
+				line-height: 1.5;
+			}
+
+			h1,
+			h2,
+			p {
+				overflow-wrap: break-word;
+				font-size: inherit;
+				font-weight: inherit;
+			}
+
+			/* Theme */
+			:root {
+				--wall: #d9d2c5;
+				--walnut: #5b3a24;
+				--walnut-dark: #3e2716;
+				--glass: #0e1513;
+				--glow: #7cf2d0;
+				--glow-dim: #1f3a33;
+				--brass: #c9a86a;
+			}
+
+			body {
+				display: grid;
+				place-items: center;
+				padding-inline: 16px;
+				background: radial-gradient(circle at 50% 35%, #e8e2d6, var(--wall) 70%);
+				font-family: 'Work Sans', system-ui, sans-serif;
+				color: var(--brass);
+			}
+
+			/* Walnut case */
+			.clock {
+				inline-size: 100%;
+				max-inline-size: 460px;
+				padding: 18px;
+				background: linear-gradient(170deg, var(--walnut), var(--walnut-dark));
+				border-radius: 18px;
+				box-shadow:
+					inset 0 1px 0 rgba(255, 255, 255, 0.12),
+					0 30px 50px -28px rgba(50, 30, 15, 0.7);
+			}
+
+			/* Glass display */
+			.display {
+				position: relative;
+				padding-block: 36px 22px;
+				padding-inline: 16px;
+				background: var(--glass);
+				border-radius: 8px;
+				box-shadow: inset 0 3px 10px rgba(0, 0, 0, 0.8);
+				text-align: center;
+				overflow: hidden;
+			}
+
+			/* Faint "unlit segments" behind the digits, like a real VFD tube */
+			.display::before {
+				content: '88:88:88';
+				position: absolute;
+				inset-block-start: 36px;
+				inset-inline: 0;
+				font-family: 'Space Mono', monospace;
+				font-size: clamp(40px, 13vw, 64px);
+				color: var(--glow-dim);
+				opacity: 0.5;
+				pointer-events: none;
+			}
+
+			#clock {
+				position: relative;
+				font-family: 'Space Mono', monospace;
+				font-size: clamp(40px, 13vw, 64px);
+				font-variant-numeric: tabular-nums;
+				line-height: 1.5;
+				color: var(--glow);
+				text-shadow:
+					0 0 6px rgba(124, 242, 208, 0.6),
+					0 0 22px rgba(124, 242, 208, 0.25);
+			}
+
+			#date {
+				margin-block-start: 6px;
+				font-family: 'Space Mono', monospace;
+				font-size: 13px;
+				letter-spacing: 0.2em;
+				text-transform: uppercase;
+				color: var(--glow);
+				opacity: 0.7;
+			}
+
+			/* Brass nameplate */
+			h1 {
+				inline-size: fit-content;
+				margin-block-start: 16px;
+				margin-inline: auto;
+				padding-block: 3px;
+				padding-inline: 14px;
+				border: 1px solid rgba(201, 168, 106, 0.5);
+				border-radius: 3px;
+				font-size: 11px;
+				letter-spacing: 0.3em;
+				text-transform: uppercase;
+			}
+		</style>
+	</head>
+	<body>
+		<main class="clock">
+			<div class="display">
+				<h2 id="clock">00:00:00</h2>
+				<p id="date"></p>
+			</div>
+			<h1>Digital Clock</h1>
+		</main>
+
+		<script>
+			const clockEl = document.getElementById('clock');
+			const dateEl = document.getElementById('date');
+
+			function pad(num) {
+				return String(num).padStart(2, '0');
+			}
+
+			function updateClock() {
+				const now = new Date();
+
+				const hours = pad(now.getHours());
+				const minutes = pad(now.getMinutes());
+				const seconds = pad(now.getSeconds());
+
+				clockEl.textContent = `${hours}:${minutes}:${seconds}`;
+				dateEl.textContent = now.toDateString();
+			}
+
+			updateClock();
+			setInterval(updateClock, 1000);
+		</script>
+	</body>
+</html>

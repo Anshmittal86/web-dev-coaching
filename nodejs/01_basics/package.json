@@ -1,0 +1,13 @@
+{
+	"name": "01_basics",
+	"version": "1.0.0",
+	"description": "Node.js basics with the fs module, blocking vs non-blocking code",
+	"main": "script.js",
+	"scripts": {
+		"start": "node script.js"
+	},
+	"keywords": [],
+	"author": "Ansh Mittal",
+	"license": "ISC",
+	"type": "commonjs"
+}

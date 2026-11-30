@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Direct Access</title>
+	</head>
+	<body>
+		<input type="text" id="username" value="John Doe" class="" />
+
+		<script>
+			const inputEl = document.querySelector('#username');
+
+			// Direct Access of the value of input
+			console.log(inputEl.value);
+
+			// Changing it:-
+			inputEl.value = 'Ansh Mittal';
+
+			console.log(inputEl.value);
+		</script>
+	</body>
+</html>

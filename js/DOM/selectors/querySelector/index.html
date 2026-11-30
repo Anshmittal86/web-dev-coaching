@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>JS QuerySelector</title>
+	</head>
+	<body>
+		<h1 id="title">Hello</h1>
+		<p class="text">First</p>
+		<p class="text">Second</p>
+
+		<script>
+			const headingEl = document.querySelector('#title');
+			const paragraphEl = document.querySelector('.text');
+
+			console.log(headingEl, paragraphEl);
+		</script>
+	</body>
+</html>
