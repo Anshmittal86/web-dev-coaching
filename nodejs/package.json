@@ -10,6 +10,14 @@
     "basics": "npm start --prefix 01_basics",
     "cjs": "npm run cjs --prefix 02_cjs_and_esm_module_system",
     "esm": "npm run esm --prefix 02_cjs_and_esm_module_system",
+    "events:basic": "npm run basic --prefix 03_events",
+    "events:multiple": "npm run multiple --prefix 03_events",
+    "events:once": "npm run once --prefix 03_events",
+    "events:args": "npm run args --prefix 03_events",
+    "events:remove": "npm run remove --prefix 03_events",
+    "events:count": "npm run count --prefix 03_events",
+    "events:error": "npm run error --prefix 03_events",
+    "events:custom": "npm run custom --prefix 03_events",
     "chat": "npm start --prefix 04_chat_app_using_class_events"
   },
   "devDependencies": {
