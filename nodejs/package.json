@@ -9,7 +9,8 @@
   "scripts": {
     "basics": "npm start --prefix 01_basics",
     "cjs": "npm run cjs --prefix 02_cjs_and_esm_module_system",
-    "esm": "npm run esm --prefix 02_cjs_and_esm_module_system"
+    "esm": "npm run esm --prefix 02_cjs_and_esm_module_system",
+    "chat": "npm start --prefix 04_chat_app_using_class_events"
   },
   "devDependencies": {
     "@types/node": "^26.6.6"

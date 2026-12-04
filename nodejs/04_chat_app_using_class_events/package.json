@@ -1,0 +1,13 @@
+{
+	"name": "04_chat_app_using_class_events",
+	"version": "1.0.0",
+	"description": "A chat room simulation built on a class that extends EventEmitter",
+	"main": "index.cjs",
+	"scripts": {
+		"start": "node index.cjs"
+	},
+	"keywords": [],
+	"author": "Ansh Mittal",
+	"license": "ISC",
+	"type": "commonjs"
+}
