@@ -1,4 +1,4 @@
-const http = request('node:http');
+const http = require('node:http');
 
 const server = http.createServer(function (req, res) {
 	console.log('Request received');
