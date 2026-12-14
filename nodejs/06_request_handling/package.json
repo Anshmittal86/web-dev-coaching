@@ -1,0 +1,20 @@
+{
+	"name": "06_request_handling",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"start:main": "node index.cjs",
+		"dev:main": "nodemon index.cjs",
+		"start:task": "node http_server_task.cjs",
+		"dev:task": "nodemon http_server_task.cjs"
+	},
+	"keywords": [],
+	"author": "Ansh Mittal",
+	"license": "ISC",
+	"type": "commonjs",
+	"dependencies": {
+		"@types/node": "^26.6.12",
+		"nodemon": "^3.1.14"
+	}
+}
